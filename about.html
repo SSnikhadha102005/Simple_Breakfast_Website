@@ -1,173 +1,352 @@
+<!-- Author: Snikhadha Sinha -->
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    /* Author: Snikhadha Sinha */
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Learn about Simple Breakfast and our mission to help students create healthy breakfast habits.">
+
+    <meta name="keywords"
+          content="about simple breakfast, student nutrition, healthy eating">
+
+    <meta name="author"
+          content="Snikhadha Sinha">
+
+    <meta name="robots"
+          content="index, follow">
+
     <title>Simple Breakfast | About</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <!-- Internal CSS for About Page Specifics -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Cinzel+Decorative:wght@400;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="styles.css">
+
     <style>
-        .about-hero {
-            display: flex;
-            gap: 20px;
-            margin-bottom: 40px;
+
+        .about-hero{
+            display:flex;
+            gap:30px;
+            align-items:center;
+            margin-bottom:50px;
         }
-        .about-hero img {
-            width: 40%;
-            object-fit: cover;
-            border: 4px solid var(--matcha);
+
+        .about-hero img{
+            width:45%;
+            border:4px solid var(--matcha);
         }
-        .about-hero-text {
-            width: 60%;
-            background-color: var(--matcha);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 40px;
-            border: 2px solid var(--peach);
+
+        .about-content{
+            width:55%;
+            background:var(--matcha);
+            padding:40px;
+            text-align:center;
         }
-        .about-hero-text h1 {
-            font-size: 38px;
-            margin-bottom: 15px;
+
+        .about-content h1{
+            margin-bottom:15px;
         }
-        .about-hero-text p {
-            font-size: 20px;
-            text-transform: uppercase;
+
+        .about-grid{
+            display:grid;
+            grid-template-columns:repeat(3,1fr);
+            gap:25px;
+            margin-top:40px;
         }
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            gap: 30px;
+
+        .about-card{
+            background:var(--cream);
+            padding:25px;
+            border:2px solid var(--peach);
+            text-align:center;
         }
-        .about-card {
-            background-color: var(--peach);
-            border: 4px solid var(--matcha);
-            padding: 30px;
-            text-align: center;
+
+        .about-card img{
+            width:100%;
+            height:180px;
+            object-fit:cover;
+            margin-bottom:15px;
         }
-        .about-card h3 {
-            font-size: 24px;
-            margin-bottom: 20px;
+
+        .mission-section{
+            margin-top:50px;
+            background:white;
+            padding:40px;
         }
-        .about-card p {
-            text-align: left;
-            text-indent: 20px;
+
+        .mission-section h2{
+            text-align:center;
+            margin-bottom:25px;
         }
-        .about-images-col {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-            align-items: center;
+
+        .values-list{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:20px;
         }
-        .about-img-box {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 100%;
+
+        .value-box{
+            background:var(--cream);
+            padding:20px;
         }
-        .about-img-box img {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-            border: 2px solid #ccc;
+
+        @media(max-width:768px){
+
+            .about-hero{
+                flex-direction:column;
+            }
+
+            .about-hero img,
+            .about-content{
+                width:100%;
+            }
+
+            .about-grid{
+                grid-template-columns:1fr;
+            }
+
+            .values-list{
+                grid-template-columns:1fr;
+            }
+
         }
-        .img-label {
-            background-color: var(--peach);
-            padding: 8px 25px;
-            border-radius: 20px;
-            margin-top: -15px;
-            font-family: var(--font-heading);
-            font-size: 16px;
-            z-index: 2;
-            position: relative;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        
-        @media (max-width: 1024px) {
-            .about-grid { grid-template-columns: 1fr 1fr; }
-            .about-images-col { grid-column: span 2; flex-direction: row; }
-        }
-        @media (max-width: 768px) {
-            .about-hero { flex-direction: column; }
-            .about-hero img, .about-hero-text { width: 100%; }
-            .about-grid { grid-template-columns: 1fr; }
-            .about-images-col { grid-column: span 1; flex-direction: column; }
-        }
+
     </style>
+
 </head>
+
 <body>
+<a href="#main-content"
+   class="skip-link">
 
-    <header>
-        <div class="header-left">
-            <img src="logo.png" alt="Simple Breakfast Logo">
-            <a href="index.html" class="logo-text">Simple Breakfast</a>
+Skip to Main Content
+
+</a>
+<header>
+
+    <div class="header-left">
+
+        <img src="logo.png"
+             alt="Simple Breakfast Logo">
+
+        <a href="index.html"
+           class="logo-text">
+            Simple Breakfast
+        </a>
+
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="about.html">About</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main id="main-content">
+
+    <section class="about-hero">
+
+        <img src="about_simple_breakfast.png"
+             alt="Healthy breakfast foods on a table">
+
+        <div class="about-content">
+
+            <h1>ABOUT SIMPLE BREAKFAST</h1>
+
+            <p>
+                We help busy students discover
+                simple, affordable, and healthy
+                breakfast ideas that fit into
+                college and high-school schedules.
+            </p>
+
         </div>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="recipes.html">Recipes</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <main>
-        <section class="about-hero">
-            <img src="about_simple_breakfast.png" alt="Breakfast bowl and toast">
-            <div class="about-hero-text">
-                <h1>ABOUT SIMPLE BREAKFAST</h1>
-                <p>Helping students start their day with simple, nourishing breakfasts</p>
-            </div>
-        </section>
+    </section>
 
-        <section class="about-grid">
-            <div class="about-card" style="box-shadow: 2px 2px 8px rgba(0,0,0,0.1);"> <!-- Inline CSS Example -->
-                <h2>OUR STORY</h2>
-                <p>Simple Breakfast began as a way to help students start their mornings with ease and confidence. We noticed how often breakfast was skipped or rushed, leaving people tired and unfocused.</p>
-                <p style="margin-top: 15px;">Our goal is to make breakfast simple, approachable, and enjoyable through quick, affordable recipes anyone can make. Today, we share fresh ideas and student-friendly meals designed to bring calm, energy, and intention to every morning.</p>
-            </div>
-            
-            <div class="about-card">
-                <h2>OUR MISSION</h2>
-                <p>Our mission is to make mornings easier for students by providing simple, nourishing, and affordable breakfast ideas that fit into busy schedules. We believe that starting the day with wholesome food builds better habits, clearer focus, and a calmer routine.</p>
-                <p style="margin-top: 15px;">Through approachable recipes, helpful tips, and student-friendly guidance, Simple Breakfast is committed to helping every learner begin their day with confidence, energy, and care.</p>
+    <section class="green-banner">
+
+        <h2>Our Purpose</h2>
+
+        <p>
+            Many students skip breakfast because
+            they feel they don't have enough time.
+            Simple Breakfast provides practical
+            solutions that are quick, affordable,
+            and nutritious.
+        </p>
+
+    </section>
+
+    <section class="about-grid">
+
+        <article class="about-card">
+
+            <img src="fresh-ingredients.png"
+                 alt="Fresh breakfast ingredients">
+
+            <h3>Fresh Ingredients</h3>
+
+            <p>
+                We encourage the use of simple,
+                wholesome ingredients that are
+                easy to find and budget-friendly.
+            </p>
+
+        </article>
+
+        <article class="about-card">
+
+            <img src="simple-steps.png"
+                 alt="Preparing breakfast">
+
+            <h3>Simple Steps</h3>
+
+            <p>
+                Every recipe is designed to be
+                easy enough for beginners and
+                efficient enough for busy mornings.
+            </p>
+
+        </article>
+
+        <article class="about-card">
+
+            <img src="student-friendly.png"
+                 alt="Students enjoying breakfast">
+
+            <h3>Student Friendly</h3>
+
+            <p>
+                Our content focuses on the needs
+                of students balancing classes,
+                work, and personal responsibilities.
+            </p>
+
+        </article>
+
+    </section>
+
+    <section class="mission-section">
+
+        <h2>Our Story</h2>
+
+        <p>
+            Simple Breakfast began as a class
+            project focused on solving a common
+            problem among students: skipping
+            breakfast. Through research and user
+            feedback, the project evolved into a
+            resource dedicated to helping students
+            build healthier daily routines.
+        </p>
+
+        <br>
+
+        <p>
+            We believe that breakfast should
+            never feel complicated. By providing
+            easy recipes, nutrition tips, and
+            practical meal-prep ideas, we aim
+            to make healthy eating accessible
+            to everyone.
+        </p>
+
+    </section>
+
+    <section class="mission-section">
+
+        <h2>Our Core Values</h2>
+
+        <div class="values-list">
+
+            <div class="value-box">
+
+                <h3>Simplicity</h3>
+
+                <p>
+                    Breakfast should be easy,
+                    realistic, and stress-free.
+                </p>
+
             </div>
 
-            <div class="about-images-col">
-                <div class="about-img-box">
-                    <img src="fresh-ingredients.png" alt="Fresh ingredients setup">
-                    <div class="img-label">FRESH INGREDIENTS</div>
-                </div>
-                <div class="about-img-box">
-                    <img src="simple-steps.png" alt="Student preparing meal">
-                    <div class="img-label">SIMPLE STEPS</div>
-                </div>
-                <div class="about-img-box">
-                    <img src="student-friendly.png" alt="Students eating together on grass">
-                    <div class="img-label">STUDENT FRIENDLY</div>
-                </div>
-            </div>
-        </section>
-    </main>
+            <div class="value-box">
 
-    <footer>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="recipes.html">Recipes</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-        <p>&copy; 2026 Simple Breakfast | Privacy | Terms</p>
-    </footer>
+                <h3>Nutrition</h3>
+
+                <p>
+                    Balanced meals help support
+                    academic performance and
+                    overall wellbeing.
+                </p>
+
+            </div>
+
+            <div class="value-box">
+
+                <h3>Accessibility</h3>
+
+                <p>
+                    Recipes should be affordable
+                    and easy to prepare.
+                </p>
+
+            </div>
+
+            <div class="value-box">
+
+                <h3>Community</h3>
+
+                <p>
+                    Student feedback helps improve
+                    our content and recommendations.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="recipes.html">Recipes</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <p>
+        &copy; 2026 Simple Breakfast |
+        Healthy breakfast ideas for busy students.
+    </p>
+
+</footer>
 
 </body>
 </html>
